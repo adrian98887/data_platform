@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Added by me
+.terraform/
+*.tfstate*
+terraform.tfvars
+logs/
+config/
+plugins/
