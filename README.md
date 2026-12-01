@@ -1,2 +1,2 @@
-# nba_data_platform
+# data_platform
 End To End Sports Data Platform
