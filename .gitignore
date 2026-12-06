@@ -230,3 +230,4 @@ terraform.tfvars
 logs/
 config/
 plugins/
+airflow/
